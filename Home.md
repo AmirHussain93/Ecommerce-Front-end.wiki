@@ -17,3 +17,7 @@ Web technology ->
 3. BootStrap
 
 Environment used is Eclpse and server is Apache tomcat Version 9.0 .
+
+Database 
+---------
+H2
